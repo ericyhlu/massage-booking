@@ -1,0 +1,105 @@
+.admin-layout {
+  padding-top: 48px;
+  padding-bottom: 60px;
+}
+
+.admin-header { margin-bottom: 32px; }
+.admin-header h1 { font-size: 2.2rem; color: var(--ink); margin-bottom: 6px; }
+.admin-header p  { color: var(--ink-muted); font-size: 0.92rem; }
+
+.admin-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--warm-white);
+  padding: 4px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--stone);
+  width: fit-content;
+  margin-bottom: 28px;
+}
+.tab-btn {
+  padding: 8px 22px;
+  border-radius: calc(var(--radius-md) - 2px);
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  background: transparent;
+  transition: all 0.18s;
+}
+.tab-btn:hover  { color: var(--ink); }
+.tab-btn.active { background: white; color: var(--ink); box-shadow: var(--shadow-sm); }
+
+/* Slot Manager */
+.sm-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.month-nav { display: flex; align-items: center; gap: 12px; }
+
+.cal-nav {
+  width: 32px; height: 32px;
+  border-radius: var(--radius-sm);
+  background: var(--warm-white);
+  border: 1px solid var(--stone);
+  font-size: 1.2rem;
+  color: var(--ink-light);
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.cal-nav:hover { background: var(--sage-light); color: var(--sage-dark); border-color: var(--sage); }
+.cal-month { font-family: var(--font-display); font-size: 1.1rem; color: var(--ink); }
+
+.create-form { margin-bottom: 20px; }
+.create-form h3 {
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+.create-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 14px;
+}
+.create-form-grid .form-group { display: flex; flex-direction: column; gap: 5px; }
+.create-form-grid .form-group label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  letter-spacing: 0.03em;
+}
+.form-actions {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding-top: 2px;
+}
+
+/* Stats */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.stat-card { text-align: center; padding: 24px; }
+.stat-num {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  color: var(--ink);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+.stat-label { font-size: 0.8rem; color: var(--ink-muted); font-weight: 500; letter-spacing: 0.03em; }
+
+.search-bar { margin-bottom: 16px; }
+
+@media (max-width: 600px) {
+  .stats-row { grid-template-columns: 1fr; }
+  .create-form-grid { grid-template-columns: 1fr; }
+  .sm-toolbar { flex-direction: column; align-items: flex-start; gap: 12px; }
+}

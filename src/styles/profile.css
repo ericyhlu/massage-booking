@@ -1,0 +1,31 @@
+.profile-modal { max-width: 400px; }
+.modal-title {
+  font-size: 1.5rem;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+.modal-desc {
+  font-size: 0.87rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+.profile-form { display: flex; flex-direction: column; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--ink-light);
+  letter-spacing: 0.03em;
+}
+.form-group input:disabled {
+  background: var(--warm-white);
+  color: var(--ink-muted);
+  cursor: not-allowed;
+}
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 8px;
+}
